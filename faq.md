@@ -27,14 +27,14 @@ In Ubuntu Precise (or newer), if you want to use gestures with 2 and 3 fingers, 
 https://wiki.ubuntu.com/Multitouch/TouchpadSupport
 
 You can simply execute this commands to allow Touchégg to use this gestures:
-`
+```
   synclient TapButton2=0
   synclient TapButton3=0
   synclient ClickFinger2=0
   synclient ClickFinger3=0
   synclient HorizTwoFingerScroll=0
   synclient VertTwoFingerScroll=0
-`
+```
 
 I personally recommend the use of synaptics to manage gestures with 1 and 2 fingers (left click, right click and two fingers scroll) and Touchégg to manage your personalised gestures with 3 or more fingers. To see how to configure synaptics:
 http://uselessuseofcat.com/?p=74
