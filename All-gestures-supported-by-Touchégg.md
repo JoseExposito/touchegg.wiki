@@ -1,11 +1,8 @@
-= Introduction =
+On this page you can find the full list of the supported gestures by Touchégg and their name in the configuration file:
 
-In this page you can find the full list of the supported gestures by Touchégg
-and their name in the configuration file:
-
-`
+```
 ~/.config/touchegg/touchegg.conf
-`
+```
 
 
 ### List of gestures ###
