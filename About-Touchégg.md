@@ -1,11 +1,3 @@
-Touchégg is free software, licensed under GPL v3.
+Touchégg is free software, licensed under [GPL v2](http://www.gnu.org/licenses/old-licenses/gpl-2.0.html)
 
 Author: José Expósito
-
-### GPL license ###
-
-You can see a description of license here: [www.gnu.org/copyleft/gpl.html][GPLv3]
-
-[![GPLv3 logo](http://www.gnu.org/graphics/gplv3-127x51.png)][GPLv3]
-
-[GPLv3]: http://www.gnu.org/copyleft/gpl.html
