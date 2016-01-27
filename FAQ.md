@@ -1,6 +1,6 @@
 ### Is my device supported by Touchégg?
 
-Touchégg uses a library named uTouch that is developed by Canonical. The list of supported hardware by uTouch is available at [Ubuntu Wiki](https://wiki.ubuntu.com/Multitouch/HardwareSupport).
+Touchégg uses a library named uTouch that is developed by Canonical. The list of supported hardware by uTouch is available on the [Ubuntu Wiki](https://wiki.ubuntu.com/Multitouch/HardwareSupport).
 
 However, the easiest way to test if your device is supported is to open a terminal and run Touchégg:
 
@@ -8,7 +8,7 @@ However, the easiest way to test if your device is supported is to open a termin
 $ touchegg
 ```
 
-If you perform gestures and your device is supported, the information about it will appear.
+If you perform gestures and your device is supported, the information about them will appear.
 
 ### I'm using Unity and I can't use gestures with 3 and 4 fingers
  
@@ -27,9 +27,9 @@ In addition you can check this wiki pages to configure your device:
 
 If you are using Ubuntu no configuration is needed.
 
-In Ubuntu Precise (or newer), if you want to use gestures with 2 and 3 fingers, you need to follow the instructions of the [Multitouch/TouchpadSupport](https://wiki.ubuntu.com/Multitouch/TouchpadSupport) from Ubuntu's wiki.
+In Ubuntu Precise (or newer), if you want to use gestures with 2 and 3 fingers, you need to follow the instructions of the [Multitouch/TouchpadSupport](https://wiki.ubuntu.com/Multitouch/TouchpadSupport) Ubuntu's wiki page.
 
-You can simply execute these commands to allow Touchégg to use those gestures:
+You can simply execute these commands to allow Touchégg to use gestures with 2 and 3 fingers:
 
 ```sh
 synclient TapButton2=0
@@ -40,4 +40,4 @@ synclient HorizTwoFingerScroll=0
 synclient VertTwoFingerScroll=0
 ```
 
-I personally recommend the use of the synaptics to manage gestures with 1 and 2 fingers (left click, right click and two fingers scroll), and Touchégg to manage your personalised gestures with 3 or more fingers. To see how to configure the **synaptics**, read [**here**](http://uselessuseofcat.com/?p=74).
+I personally recommend the use of the synaptics to manage gestures with 1 and 2 fingers (left click, right click and two fingers scroll), and Touchégg to manage your personalised gestures with 3 or more fingers. To see how to configure **synaptics**, check [**this article**](http://uselessuseofcat.com/?p=74).
