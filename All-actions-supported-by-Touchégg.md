@@ -1,12 +1,10 @@
-### Introduction ###
-
-In this page you can find a full list of the actions supported by Touchégg.
+On this page you can find a full list of the actions supported by Touchégg.
 
 In addition you can see how to configure it editing the configuration file:
 
-`
+```
 ~/.config/touchegg/touchegg.conf
-`
+```
 
 
 
