@@ -4,7 +4,9 @@ Touchégg uses a library call uTouch developed by Canonical. The list of support
 
 However, the easiest way to test if your device is supported is to open a terminal and run Touchégg:
 
-`$ touchegg`
+```
+$ touchegg
+```
 
 If you perform gestures and your device is supported, the information about it will appear.
 
@@ -27,7 +29,7 @@ In Ubuntu Precise (or newer), if you want to use gestures with 2 and 3 fingers, 
 https://wiki.ubuntu.com/Multitouch/TouchpadSupport
 
 You can simply execute this commands to allow Touchégg to use this gestures:
-```
+```sh
   synclient TapButton2=0
   synclient TapButton3=0
   synclient ClickFinger2=0
