@@ -41,3 +41,5 @@ synclient VertTwoFingerScroll=0
 ```
 
 I personally recommend the use of the synaptics to manage gestures with 1 and 2 fingers (left click, right click and two fingers scroll), and Touchégg to manage your personalised gestures with 3 or more fingers. To see how to configure **synaptics**, check [**this article**](http://uselessuseofcat.com/?p=74).
+
+If you are using a [ETPS/2 Elantech touchpad](https://github.com/JoseExposito/touchegg/issues/265) follow [this article](http://www.evilcodingmonkey.com/2014/01/23/ubuntu-activate-multi-touch-on-elantech/) to enable multitouch.
