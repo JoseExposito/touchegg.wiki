@@ -14,6 +14,11 @@ If you perform gestures and your device is supported, the information about them
  
 Unity reserves to itself gestures with 3 and 4 fingers making impossible to Touchégg make use of them.
 
+### I'm using Ubuntu 16.04 and Touchégg doesn't work 
+
+On Ubuntu 16.04 Touchégg needs to start before your desktop environment:
+https://github.com/JoseExposito/touchegg/issues/273#issuecomment-226754580
+
 ### There is a GUI available to configure Touchégg?
  
 Yes, check out [Touchégg-GCE](https://github.com/Raffarti/Touchegg-gce).
