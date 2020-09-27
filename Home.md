@@ -1,5 +1,1 @@
-### Welcome to the Touchégg wiki! ###
-
-Touchégg is a multi-touch gestures recogniser written in C++ using the Qt 4 and utouch-geis.
-
-By editing a simple configuration file you can attach an action to a particular gesture and -by performing those gestures on your trackpad- maximize, minimize or resize windows, show your desktop, emulate mouse clicks and more.
+This wiki is deprecated, find the documentation in the [README.md](https://github.com/JoseExposito/touchegg#readme) file.
