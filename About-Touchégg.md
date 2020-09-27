@@ -1,3 +1,1 @@
-Touchégg is free software, licensed under [GPL v2](http://www.gnu.org/licenses/old-licenses/gpl-2.0.html)
-
-Author: José Expósito
+This wiki is deprecated, find the documentation in the [README.md](https://github.com/JoseExposito/touchegg#readme) file.
